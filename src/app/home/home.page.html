@@ -1,0 +1,15 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      Camera App
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <ion-button ></ion-button>
+  <ion-button (click)="openCamera()">Take a Photo</ion-button>
+  @if(photo){
+    <ion-img [src]="photo"></ion-img>
+  }
+</ion-content>
